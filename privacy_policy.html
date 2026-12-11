@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AurumDial &amp; AurumDial Calendar — Privacy Policy / 隱私權政策</title>
+  <style>
+    :root {
+      --bg: #0f1014;
+      --card: #181a21;
+      --border: #7a6128;
+      --gold: #e6c268;
+      --text: #f2ece1;
+      --muted: #b7ad9a;
+    }
+    body {
+      margin: 0;
+      padding: 32px 18px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
+      line-height: 1.72;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    h1 { color: var(--gold); margin-top: 0; font-size: 1.7rem; letter-spacing: 0.04em; }
+    h2 { color: var(--gold); margin-top: 28px; font-size: 1.18rem; border-bottom: 1px solid rgba(230,194,104,0.25); padding-bottom: 6px; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 24px; }
+    code { background: rgba(230,194,104,0.12); color: var(--gold); padding: 2px 6px; border-radius: 4px; }
+    hr { border: none; border-top: 1px solid rgba(230,194,104,0.25); margin: 36px 0; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>AurumDial 系列應用程式隱私權政策</h1>
+    <p class="meta">
+      適用套件：<code>com.jongren.aurum.watchface</code>（AurumDial 錶盤）與 <code>com.jongren.aurum.calendar</code>（AurumDial 行事曆夥伴）<br />
+      開發者：jongren ｜ 生效日期：2026-12-11
+    </p>
+
+    <h2>1. 核心隱私承諾（100% 裝置本機運算）</h2>
+    <p>
+      我們高度重視您的個人隱私。AurumDial 錶盤本體為純聲明式 Watch Face Format 錶盤，不含任何網路程式碼或追蹤器。
+      AurumDial 行事曆夥伴 App 僅在您的 Wear OS 手錶本機端讀取行事曆資料以繪製錶盤外圈立體金屬弧線與行程詳情卡——<strong>所有行程資料絕不上傳至任何開發者伺服器、絕不與第三方分享、亦不包含任何廣告或行為追蹤 SDK</strong>。
+    </p>
+
+    <h2>2. 權限使用說明</h2>
+    <ul>
+      <li>
+        <strong>讀取行事曆（<code>android.permission.READ_CALENDAR</code>）</strong>：
+        僅供 <code>com.jongren.aurum.calendar</code> 在手錶本機讀取您勾選同步的行事曆事件（開始／結束時間、標題、地點與所屬日曆），以計算未來 12 小時弧線位置及點擊外圈時顯示行程卡片。本 App 僅具唯讀權限，絕不修改或刪除您的行事曆。
+      </li>
+      <li>
+        <strong>Google Play 帳單服務（<code>com.android.vending.BILLING</code>）</strong>：
+        用於處理一次性永久買斷商品（<code>aurum_pro_lifetime</code>）之購買與恢復已購狀態。所有付款資訊皆由 Google Play 安全處理，開發者無法存取您的信用卡或帳單資料。
+      </li>
+    </ul>
+
+    <h2>3. 資料保存與刪除</h2>
+    <p>
+      您的偏好設定（勾選的日曆、貴金屬分色偏好與本機 7 天試用啟用時間）僅儲存於手錶本機的 Android DataStore 私有空間。您可隨時於手錶系統設定中清除應用程式資料或解除安裝本 App，即可徹底刪除所有本機設定。
+    </p>
+
+    <h2>4. 聯絡方式</h2>
+    <p>
+      若對本隱私權政策有任何疑問，請透過 Google Play 商店頁面上刊載的開發者客服信箱與 <strong>jongren</strong> 聯繫。
+    </p>
+
+    <hr />
+
+    <h1>Privacy Policy — AurumDial Watch Face &amp; Calendar Companion</h1>
+    <p class="meta">
+      Applies to: <code>com.jongren.aurum.watchface</code> &amp; <code>com.jongren.aurum.calendar</code><br />
+      Developer: jongren | Effective Date: December 11, 2026
+    </p>
+
+    <h2>1. Privacy-First Commitment (100% On-Device Processing)</h2>
+    <p>
+      Your privacy is fundamental to AurumDial. <code>com.jongren.aurum.watchface</code> is a pure declarative Watch Face Format package containing zero executable code, zero analytics, and zero network access.
+      <code>com.jongren.aurum.calendar</code> reads your synced Wear OS calendar events strictly <strong>on-device</strong> to render the 12-hour metallic schedule ring and sector detail cards.
+      <strong>We do not collect, transmit, store on external servers, sell, or share your calendar data with any third party. No advertising or third-party analytics SDKs are included.</strong>
+    </p>
+
+    <h2>2. Permissions Used</h2>
+    <ul>
+      <li>
+        <strong>Read Calendar (<code>android.permission.READ_CALENDAR</code>)</strong>:
+        Used solely by <code>com.jongren.aurum.calendar</code> on your watch to read event timestamps, titles, locations, and calendar account names for rendering the 12-hour metallic schedule arcs and showing meeting details when you tap an outer hour sector. Access is strictly read-only.
+      </li>
+      <li>
+        <strong>Google Play Billing (<code>com.android.vending.BILLING</code>)</strong>:
+        Used solely to process and restore the optional one-time lifetime Pro upgrade (<code>aurum_pro_lifetime</code>) through Google Play. Payment details are handled exclusively by Google Play and are never visible to the developer.
+      </li>
+    </ul>
+
+    <h2>3. Data Retention &amp; Deletion</h2>
+    <p>
+      App preferences (selected calendars, precious metal color assignments, and local 7-day trial start timestamp) are stored exclusively in private on-device Android DataStore storage. Clearing app storage or uninstalling the app permanently removes all local data.
+    </p>
+
+    <h2>4. Contact</h2>
+    <p>
+      For privacy questions or support, please contact developer <strong>jongren</strong> via the support email listed on our Google Play Store page.
+    </p>
+  </main>
+</body>
+</html>
